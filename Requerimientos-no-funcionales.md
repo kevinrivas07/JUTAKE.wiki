@@ -1,0 +1,1 @@
+Esta es la lista de los requerimientos no funcionales 
