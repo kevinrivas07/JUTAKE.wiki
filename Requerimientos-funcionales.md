@@ -41,6 +41,9 @@ Historias de usuario
 - Como usuario, quiero revisar los libros que tengo en préstamo y las fechas de devolución para evitar multas.
 
 Diagrama UML grupal JUTAKE
+=======================================
+![DIAGRAMA UML JUTAKE](https://github.com/user-attachments/assets/46775918-5aa4-435f-a11a-aa5764732f4c)
+
 
 
 
