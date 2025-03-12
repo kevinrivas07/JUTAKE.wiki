@@ -1,6 +1,7 @@
 # Este es el listado de requerimientos funcionales 
 ## Subtitulo
 Requerimientos Funcionales
+
 Agregar nuevos libros al catálogo.
 Modificar información de libros existentes.
 Eliminar libros del catálogo.
