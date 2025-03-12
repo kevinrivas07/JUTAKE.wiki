@@ -22,4 +22,11 @@ Requerimientos Funcionales
 - Administradores pueden gestionar libros y usuarios.
 - Usuarios pueden buscar libros y gestionar préstamos.
 
+Requerimientos no funcionales
+=======================================
+
+
+
+
+
 
