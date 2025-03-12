@@ -2,8 +2,8 @@
 ## Subtitulo
 Requerimientos Funcionales
 
--Agregar nuevos libros al catálogo.
--Modificar información de libros existentes.
+*Agregar nuevos libros al catálogo.
+*Modificar información de libros existentes.
 -Eliminar libros del catálogo.
 -Registrar múltiples ejemplares de un mismo título.
 -Buscar libros utilizando filtros como autor, título, categoría o disponibilidad.
