@@ -43,28 +43,28 @@ Requerimientos no funcionales
 Historias de usuario
 =======================================
 
-- Como administrador, quiero agregar nuevos libros al catálogo para mantener actualizada la colección de la biblioteca. 
-- Como administrador, quiero actualizar libros del catálogo para mantener actualizada la colección de la biblioteca.
-- Como administrador, quiero eliminar libros del catálogo para mantener actualizada la colección de la biblioteca.
-- Como administrador, quiero buscar libros en el catálogo para verificar su disponibilidad o actualizar su información.
-- Como administrador, quiero filtrar los libros por autor para facilitar la localización de los libros.
-- Como administrador, quiero filtrar los libros por titulo para facilitar la localización de los libros.
-- Como administrador, quiero filtrar los libros por categoría para facilitar la localización de los libros.
-- Como administrador, quiero filtrar los libros por disponibilidad para facilitar la localización de los libros.
-- Como administrador, quiero modificar el estado de un libro para reflejar si está disponible o en préstamo. 
-- Como administrador, quiero revisar el historial de préstamos de un usuario para detectar patrones de incumplimiento.
-- Como administrador, quiero revisar el historial devoluciones de un usuario para detectar patrones de incumplimiento.
-- Como administrador, quiero bloquear a un usuario que tenga multas o retrasos en la devolución de libros para evitar nuevos préstamos.
-- Como administrador, quiero desbloquear a un usuario una vez que haya regularizado su situación para permitirle nuevos préstamos.
-- Como administrador, quiero registrar el préstamo de un libro a un usuario para mantener el control de los libros.
-- Como administrador, quiero establecer una fecha de préstamo y devolución para mantener el control de los libros.
-- Como administrador, quiero verificar si un usuario tiene multas o retrasos antes de aprobar un préstamo para evitar problemas.
-- Como usuario, quiero buscar y visualizar libros disponibles en el catálogo para encontrar títulos de mi interés.
-- Como usuario, quiero realizar prestamos de libros para poder acceder a ellos.
-- Como usuario, quiero revisar los libros que tengo en préstamo y las fechas de devolución para evitar multas.
-- Como usuario, quiero crear una cuenta en la biblioteca con mi información personal validada para poder acceder a los servicios.
-- Como usuario, quiero consultar cuántos días restan para la devolución de un libro que tengo en préstamo para planificar mi tiempo.
-- Como usuario, quiero revisar mi perfil para ver mi información personal y estado de cuenta.
+- HU-000 Como administrador, quiero verificar si un usuario tiene multas o retrasos antes de aprobar un préstamo para evitar problemas.
+- HU-001 Como administrador, quiero establecer una fecha de préstamo y devolución para mantener el control de los libros.
+- HU-002 Como administrador, quiero agregar nuevos libros al catálogo para mantener actualizada la colección de la biblioteca. 
+- HU-003 Como administrador, quiero actualizar libros del catálogo para mantener actualizada la colección de la biblioteca.
+- HU-004 Como administrador, quiero eliminar libros del catálogo para mantener actualizada la colección de la biblioteca.
+- HU-005 Como administrador, quiero buscar libros en el catálogo para verificar su disponibilidad o actualizar su información.
+- HU-006 Como administrador, quiero filtrar los libros por autor para facilitar la localización de los libros.
+- HU-007 Como administrador, quiero filtrar los libros por titulo para facilitar la localización de los libros.
+- HU-008 Como administrador, quiero filtrar los libros por categoría para facilitar la localización de los libros.
+- HU-009 Como administrador, quiero filtrar los libros por disponibilidad para facilitar la localización de los libros.
+- HU-010 Como administrador, quiero modificar el estado de un libro para reflejar si está disponible o en préstamo. 
+- HU-011 Como administrador, quiero revisar el historial de préstamos de un usuario para detectar patrones de incumplimiento.
+- HU-012 Como administrador, quiero revisar el historial devoluciones de un usuario para detectar patrones de incumplimiento.
+- HU-013 Como administrador, quiero bloquear a un usuario que tenga multas o retrasos en la devolución de libros para evitar nuevos préstamos.
+- HU-014 Como administrador, quiero desbloquear a un usuario una vez que haya regularizado su situación para permitirle nuevos préstamos.
+- HU-015 Como administrador, quiero registrar el préstamo de un libro a un usuario para mantener el control de los libros.
+- HU-016 Como usuario, quiero buscar y visualizar libros disponibles en el catálogo para encontrar títulos de mi interés.
+- HU-017 Como usuario, quiero realizar prestamos de libros para poder acceder a ellos.
+- HU-018 Como usuario, quiero revisar los libros que tengo en préstamo y las fechas de devolución para evitar multas.
+- HU-019 Como usuario, quiero crear una cuenta en la biblioteca con mi información personal validada para poder acceder a los servicios.
+- HU-020 Como usuario, quiero consultar cuántos días restan para la devolución de un libro que tengo en préstamo para planificar mi tiempo.
+- HU-021 Como usuario, quiero revisar mi perfil para ver mi información personal y estado de cuenta.
 
 Diagrama UML grupal JUTAKE
 =======================================
