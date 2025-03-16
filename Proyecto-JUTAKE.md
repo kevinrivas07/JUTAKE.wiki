@@ -69,6 +69,9 @@ Historias de usuario
 Diagrama UML grupal JUTAKE
 =======================================
 ![DIAGRAMA UML JUTAKE](https://github.com/user-attachments/assets/46775918-5aa4-435f-a11a-aa5764732f4c)
+Mapa de historias
+=======================================
+https://miro.com/welcomeonboard/ZE5IMHJvUnNNWUZxa0pYK09KdnJsMmp2cU45WkVoeEd1S2gxTkU5ZkJnb3dGVUhMUStDRXFjSm9QaWkvT2pmUFNmUmtIQUEzSDM4OFNKRmNTR3NUTEVubTltdEd1Y0xMQTQ5NVBENVdjUENpOVd1bzFsRVVpTzFHUmpmUHBqeE9hWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=471921271534
 
 
 
