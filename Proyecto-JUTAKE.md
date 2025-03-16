@@ -43,11 +43,20 @@ Requerimientos no funcionales
 Historias de usuario
 =======================================
 
-- Historias de Usuario Como administrador, quiero agregar nuevos libros al catálogo para mantener actualizada la colección de la biblioteca. 
+- Como administrador, quiero agregar nuevos libros al catálogo para mantener actualizada la colección de la biblioteca. 
 - Como administrador, quiero buscar libros en el catálogo para verificar su disponibilidad o actualizar su información.
 - Como administrador, quiero modificar el estado de un libro para reflejar si está disponible o en préstamo. 
+- Como administrador, quiero revisar el historial de préstamos y devoluciones de un usuario para detectar patrones de incumplimiento.
+- Como administrador, quiero bloquear a un usuario que tenga multas o retrasos en la devolución de libros para evitar nuevos préstamos.
+- Como administrador, quiero desbloquear a un usuario una vez que haya regularizado su situación para permitirle nuevos préstamos.
+- Como administrador, quiero registrar el préstamo de un libro a un usuario y establecer una fecha de devolución para mantener el control de los libros.
+- Como administrador, quiero verificar si un usuario tiene multas o retrasos antes de aprobar un préstamo para evitar problemas.
 - Como usuario, quiero buscar y visualizar libros disponibles en el catálogo para encontrar títulos de mi interés.
 - Como usuario, quiero revisar los libros que tengo en préstamo y las fechas de devolución para evitar multas.
+- Como usuario, quiero crear una cuenta en la biblioteca con mi información personal validada para poder acceder a los servicios.
+- Como usuario, quiero revisar los libros que tengo en préstamo y las fechas de devolución para evitar multas.
+- Como usuario, quiero consultar cuántos días restan para la devolución de un libro que tengo en préstamo para planificar mi tiempo.
+- Como usuario, quiero revisar mi perfil para ver mi información personal y estado de cuenta.
 
 Diagrama UML grupal JUTAKE
 =======================================
